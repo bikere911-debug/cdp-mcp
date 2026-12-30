@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdp-mcp"
+version = "0.1.0"
+description = "CDP-native MCP: Claude controls YOUR real Chrome, logged in"
+requires-python = ">=3.12"
+dependencies = ["fastmcp>=4.2", "websocket-client>=1.9", "requests>=2.34"]
+
+[project.scripts]
+cdp-mcp = "cdp_mcp.server:main"
+
+[tool.setuptools]
+packages = ["cdp_mcp", "cdp_mcp.core", "cdp_mcp.tools"]

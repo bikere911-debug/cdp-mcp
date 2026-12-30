@@ -1,0 +1,11 @@
+pro/
+license_server/
+build/
+dist/
+__pycache__/
+.venv/
+*.spec
+marketing/
+FREE-LAUNCH.md
+LAUNCH.md
+MARKETING-STRATEGY.md
